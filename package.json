@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "postcss src/tailwindsrc.css -o 'dist/tailwind.css'",
+    "build": "node init && postcss src/tailwindsrc.css -o 'dist/tailwind.css'",
     "watch": "watch 'npm run build' ./src",
-    "start": "browser-sync start --proxy 'tailwind1.tst' --files './**.*' "
+    "start": "node init && browser-sync start --proxy 'tailwind1.tst' --files './**.*' "
   },
   "keywords": [],
   "author": "",
